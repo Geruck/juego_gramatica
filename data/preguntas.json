@@ -1,9 +1,58 @@
 {
   "es": {
     "1": {
-      "nombre": "Nivel Inicial",
+      "nombre": "Nivel 1: Sujeto y Predicado",
       "preguntas": [
-        {"oracion": "El perro corre.", "pregunta": "¿Sujeto?", "options": ["El perro", "corre"], "correcta": "El perro"}
+        {"oracion": "El pequeño cachorro duerme en su cama.", "pregunta": "¿Cuál es el sujeto?", "options": ["El pequeño cachorro", "duerme", "en su cama"], "correcta": "El pequeño cachorro"},
+        {"oracion": "Mis abuelos viajan a la montaña cada verano.", "pregunta": "¿Cuál es el sujeto?", "options": ["viajan", "cada verano", "Mis abuelos"], "correcta": "Mis abuelos"},
+        {"oracion": "Comieron pizza todos los amigos.", "pregunta": "¿Cuál es el sujeto?", "options": ["todos los amigos", "Comieron pizza", "pizza"], "correcta": "todos los amigos"},
+        {"oracion": "La luz de la luna ilumina el sendero.", "pregunta": "¿Cuál es el predicado?", "options": ["ilumina el sendero", "La luz de la luna", "ilumina"], "correcta": "ilumina el sendero"},
+        {"oracion": "Las computadoras nuevas funcionan muy rápido.", "pregunta": "¿Cuál es el sujeto?", "options": ["funcionan", "Las computadoras nuevas", "muy rápido"], "correcta": "Las computadoras nuevas"},
+        {"oracion": "Nosotros jugamos al fútbol el sábado.", "pregunta": "¿Cuál es el pronombre que funciona como sujeto?", "options": ["fútbol", "sábado", "Nosotros"], "correcta": "Nosotros"},
+        {"oracion": "Ayer corrieron los atletas por el parque.", "pregunta": "¿Cuál es el sujeto?", "options": ["los atletas", "por el parque", "Ayer corrieron"], "correcta": "los atletas"},
+        {"oracion": "El agua fresca de la fuente es potable.", "pregunta": "¿Cuál es el sujeto?", "options": ["es potable", "El agua fresca de la fuente", "fuente"], "correcta": "El agua fresca de la fuente"},
+        {"oracion": "Ella escribe un diario secreto.", "pregunta": "¿Cuál es el predicado?", "options": ["secreto", "escribe un diario secreto", "Ella"], "correcta": "escribe un diario secreto"},
+        {"oracion": "Los libros de la biblioteca son antiguos.", "pregunta": "¿Cuál es el sujeto?", "options": ["Los libros de la biblioteca", "son antiguos", "biblioteca"], "correcta": "Los libros de la biblioteca"},
+        {"oracion": "Mi hermano pequeño canta muy bien.", "pregunta": "¿Cuál es el sujeto?", "options": ["pequeño", "Mi hermano pequeño", "canta"], "correcta": "Mi hermano pequeño"},
+        {"oracion": "El sol calienta la arena de la playa.", "pregunta": "¿Cuál es el predicado?", "options": ["calienta la arena de la playa", "El sol", "arena"], "correcta": "calienta la arena de la playa"},
+        {"oracion": "Ustedes llegaron tarde a la reunión.", "pregunta": "¿Cuál es el sujeto?", "options": ["reunión", "tarde", "Ustedes"], "correcta": "Ustedes"}
+      ]
+    },
+    "2": {
+      "nombre": "Nivel 2: Núcleos del Sujeto y Predicado",
+      "preguntas": [
+        {"oracion": "La mochila azul tiene muchos bolsillos.", "pregunta": "¿Cuál es el núcleo del sujeto (sustantivo)?", "options": ["azul", "muchos", "mochila"], "correcta": "mochila"},
+        {"oracion": "El motor del coche hace un ruido extraño.", "pregunta": "¿Cuál es el núcleo del sujeto?", "options": ["motor", "coche", "ruido"], "correcta": "motor"},
+        {"oracion": "Aquellos pájaros volaron hacia el sur.", "pregunta": "¿Cuál es el núcleo del predicado (verbo)?", "options": ["Aquellos", "volaron", "sur"], "correcta": "volaron"},
+        {"oracion": "La profesora de inglés explicó la lección.", "pregunta": "¿Cuál es el núcleo del sujeto?", "options": ["inglés", "lección", "profesoras"], "correcta": "profesora"},
+        {"oracion": "Tus amigos trajeron un regalo para ti.", "pregunta": "¿Cuál es el núcleo del predicado?", "options": ["trajeron", "amigos", "regalo"], "correcta": "trajeron"},
+        {"oracion": "Esa casa antigua tiene fantasmas.", "pregunta": "¿Cuál es el núcleo del sujeto?", "options": ["antigua", "fantasmas", "casa"], "correcta": "casa"},
+        {"oracion": "El cartero entregó las cartas a tiempo.", "pregunta": "¿Cuál es el núcleo del predicado?", "options": ["entregó", "cartero", "cartas"], "correcta": "entregó"},
+        {"oracion": "La lluvia intensa inundó las calles.", "pregunta": "¿Cuál es el núcleo del sujeto?", "options": ["intensa", "lluvia", "calles"], "correcta": "lluvia"},
+        {"oracion": "Ellos nadan en la piscina municipal.", "pregunta": "¿Cuál es el núcleo del predicado?", "options": ["nadan", "piscina", "Ellos"], "correcta": "nadan"},
+        {"oracion": "La capital de Francia es París.", "pregunta": "¿Cuál es el núcleo del sujeto?", "options": ["Francia", "París", "capital"], "correcta": "capital"},
+        {"oracion": "Aquel famoso actor firmó muchos autógrafos.", "pregunta": "¿Cuál es el núcleo del predicado?", "options": ["actor", "firmó", "autógrafos"], "correcta": "firmó"},
+        {"oracion": "Unos gatos blancos maúllan en el tejado.", "pregunta": "¿Cuál es el núcleo del sujeto?", "options": ["gatos", "blancos", "maúllan"], "correcta": "gatos"},
+        {"oracion": "El equipo de fútbol ganó el campeonato.", "pregunta": "¿Cuál es el núcleo del sujeto?", "options": ["fútbol", "campeonato", "equipo"], "correcta": "equipo"},
+        {"oracion": "Las manzanas rojas están deliciosas.", "pregunta": "¿Cuál es el núcleo del predicado?", "options": ["están", "rojas", "manzanas"], "correcta": "están"}
+      ]
+    },
+    "3": {
+      "nombre": "Nivel 3: Complementos Directo e Indirecto",
+      "preguntas": [
+        {"oracion": "Mario envió un mensaje a su madre.", "pregunta": "¿Cuál es el Complemento Directo (¿qué envió?)?", "options": ["un mensaje", "a su madre", "Mario"], "correcta": "un mensaje"},
+        {"oracion": "El jardinero riega las plantas cada tarde.", "pregunta": "¿Cuál es el Complemento Directo?", "options": ["cada tarde", "jardinero", "las plantas"], "correcta": "las plantas"},
+        {"oracion": "Dimos un aplauso a los músicos.", "pregunta": "¿Cuál es el Complemento Indirecto (¿a quién?)?", "options": ["un aplauso", "a los músicos", "Dimos"], "correcta": "a los músicos"},
+        {"oracion": "Ana compró bombones para sus sobrinos.", "pregunta": "¿Cuál es el Complemento Indirecto?", "options": ["bombones", "Ana", "para sus sobrinos"], "correcta": "para sus sobrinos"},
+        {"oracion": "El arquitecto diseñó el edificio.", "pregunta": "¿Cuál es el Complemento Directo?", "options": ["arquitecto", "el edificio", "diseñó"], "correcta": "el edificio"},
+        {"oracion": "Luis pidió la cuenta al camarero.", "pregunta": "¿Cuál es el Complemento Indirecto?", "options": ["al camarero", "la cuenta", "Luis"], "correcta": "al camarero"},
+        {"oracion": "Mi madre preparó una tarta de chocolate.", "pregunta": "¿Cuál es el Complemento Directo?", "options": ["una tarta de chocolate", "Mi madre", "preparó"], "correcta": "una tarta de chocolate"},
+        {"oracion": "Entregamos el paquete al portero.", "pregunta": "¿Cuál es el Complemento Directo?", "options": ["al portero", "Entregamos", "el paquete"], "correcta": "el paquete"},
+        {"oracion": "Escribí una carta a mi mejor amigo.", "pregunta": "¿Cuál es el Complemento Indirecto?", "options": ["una carta", "a mi mejor amigo", "Escribí"], "correcta": "a mi mejor amigo"},
+        {"oracion": "El policía puso una multa al conductor.", "pregunta": "¿Cuál es el Complemento Directo?", "options": ["al conductor", "una multa", "policía"], "correcta": "una multa"},
+        {"oracion": "Traje flores para mi abuela.", "pregunta": "¿Cuál es el Complemento Indirecto?", "options": ["para mi abuela", "flores", "Traje"], "correcta": "para mi abuela"},
+        {"oracion": "Los científicos descubrieron una nueva cura.", "pregunta": "¿Cuál es el Complemento Directo?", "options": ["científicos", "nueva cura", "una nueva cura"], "correcta": "una nueva cura"},
+        {"oracion": "Conté un secreto a mi hermano.", "pregunta": "¿Cuál es el Complemento Indirecto?", "options": ["a mi hermano", "un secreto", "Conté"], "correcta": "a mi hermano"}
       ]
     }
   }
