@@ -1,58 +1,58 @@
 {
   "es": {
     "1": {
-      "nombre": "Nivel 1: Sujeto y Predicado",
+      "nombre": "Nivel 1: El Equipo (Sujeto y Predicado)",
       "preguntas": [
-        {"oracion": "El pequeño cachorro duerme en su cama.", "pregunta": "¿Cuál es el sujeto?", "options": ["El pequeño cachorro", "duerme", "en su cama"], "correcta": "El pequeño cachorro"},
-        {"oracion": "Mis abuelos viajan a la montaña cada verano.", "pregunta": "¿Cuál es el sujeto?", "options": ["viajan", "cada verano", "Mis abuelos"], "correcta": "Mis abuelos"},
-        {"oracion": "Comieron pizza todos los amigos.", "pregunta": "¿Cuál es el sujeto?", "options": ["todos los amigos", "Comieron pizza", "pizza"], "correcta": "todos los amigos"},
-        {"oracion": "La luz de la luna ilumina el sendero.", "pregunta": "¿Cuál es el predicado?", "options": ["ilumina el sendero", "La luz de la luna", "ilumina"], "correcta": "ilumina el sendero"},
-        {"oracion": "Las computadoras nuevas funcionan muy rápido.", "pregunta": "¿Cuál es el sujeto?", "options": ["funcionan", "Las computadoras nuevas", "muy rápido"], "correcta": "Las computadoras nuevas"},
-        {"oracion": "Nosotros jugamos al fútbol el sábado.", "pregunta": "¿Cuál es el pronombre que funciona como sujeto?", "options": ["fútbol", "sábado", "Nosotros"], "correcta": "Nosotros"},
-        {"oracion": "Ayer corrieron los atletas por el parque.", "pregunta": "¿Cuál es el sujeto?", "options": ["los atletas", "por el parque", "Ayer corrieron"], "correcta": "los atletas"},
-        {"oracion": "El agua fresca de la fuente es potable.", "pregunta": "¿Cuál es el sujeto?", "options": ["es potable", "El agua fresca de la fuente", "fuente"], "correcta": "El agua fresca de la fuente"},
-        {"oracion": "Ella escribe un diario secreto.", "pregunta": "¿Cuál es el predicado?", "options": ["secreto", "escribe un diario secreto", "Ella"], "correcta": "escribe un diario secreto"},
-        {"oracion": "Los libros de la biblioteca son antiguos.", "pregunta": "¿Cuál es el sujeto?", "options": ["Los libros de la biblioteca", "son antiguos", "biblioteca"], "correcta": "Los libros de la biblioteca"},
-        {"oracion": "Mi hermano pequeño canta muy bien.", "pregunta": "¿Cuál es el sujeto?", "options": ["pequeño", "Mi hermano pequeño", "canta"], "correcta": "Mi hermano pequeño"},
-        {"oracion": "El sol calienta la arena de la playa.", "pregunta": "¿Cuál es el predicado?", "options": ["calienta la arena de la playa", "El sol", "arena"], "correcta": "calienta la arena de la playa"},
-        {"oracion": "Ustedes llegaron tarde a la reunión.", "pregunta": "¿Cuál es el sujeto?", "options": ["reunión", "tarde", "Ustedes"], "correcta": "Ustedes"}
+        {"oracion": "El delantero centro marcó un golazo de tijera.", "pregunta": "¿Cuál es el sujeto?", "options": ["marcó un golazo", "El delantero centro", "de tijera"], "correcta": "El delantero centro"},
+        {"oracion": "Los defensas centrales bloquean el paso al rival.", "pregunta": "¿Cuál es el predicado?", "options": ["Los defensas centrales", "al rival", "bloquean el paso al rival"], "correcta": "bloquean el paso al rival"},
+        {"oracion": "Lionel Messi entrena muy temprano cada mañana.", "pregunta": "¿Cuál es el sujeto?", "options": [" Lionel Messi", "entrena muy temprano", "cada mañana"], "correcta": " Lionel Messi"},
+        {"oracion": "Gritaron el gol todos los hinchas del estadio.", "pregunta": "¿Cuál es el sujeto?", "options": ["Gritaron el gol", "todos los hinchas del estadio", "el estadio"], "correcta": "todos los hinchas del estadio"},
+        {"oracion": "El árbitro principal pitó el final del partido.", "pregunta": "¿Cuál es el sujeto?", "options": ["El árbitro principal", "el final del partido", "pitó"], "correcta": "El árbitro principal"},
+        {"oracion": "La pelota oficial rodó por el césped mojado.", "pregunta": "¿Cuál es el predicado?", "options": ["La pelota oficial", "rodó por el césped mojado", "por el césped"], "correcta": "rodó por el césped mojado"},
+        {"oracion": "Nosotros ganamos el torneo de verano.", "pregunta": "¿Cuál es el sujeto?", "options": ["Nosotros", "ganamos el torneo", "verano"], "correcta": "Nosotros"},
+        {"oracion": "El portero titular detuvo un penalti decisivo.", "pregunta": "¿Cuál es el sujeto?", "options": ["detuvo un penalti", "El portero titular", "decisivo"], "correcta": "El portero titular"},
+        {"oracion": "Corren velozmente los extremos por la banda.", "pregunta": "¿Cuál es el sujeto?", "options": ["Corren velozmente", "por la banda", "los extremos"], "correcta": "los extremos"},
+        {"oracion": "La red del arco vibró con el disparo.", "pregunta": "¿Cuál es el predicado?", "options": ["vibró con el disparo", "La red del arco", "el disparo"], "correcta": "vibró con el disparo"},
+        {"oracion": "Mi equipo favorito viste de color azul.", "pregunta": "¿Cuál es el sujeto?", "options": ["azul", "viste de color", "Mi equipo favorito"], "correcta": "Mi equipo favorito"},
+        {"oracion": "El entrenador dio instrucciones desde la banda.", "pregunta": "¿Cuál es el sujeto?", "options": ["El entrenador", "dio instrucciones", "desde la banda"], "correcta": "El entrenador"},
+        {"oracion": "Ellos celebran la victoria en el vestuario.", "pregunta": "¿Cuál es el sujeto?", "options": ["victoria", "en el vestuario", "Ellos"], "correcta": "Ellos"},
+        {"oracion": "Un gran trofeo brilla en la vitrina.", "pregunta": "¿Cuál es el sujeto?", "options": ["Un gran trofeo", "brilla", "en la vitrina"], "correcta": "Un gran trofeo"}
       ]
     },
     "2": {
-      "nombre": "Nivel 2: Núcleos del Sujeto y Predicado",
+      "nombre": "Nivel 2: El Capitán (Núcleos)",
       "preguntas": [
-        {"oracion": "La mochila azul tiene muchos bolsillos.", "pregunta": "¿Cuál es el núcleo del sujeto (sustantivo)?", "options": ["azul", "muchos", "mochila"], "correcta": "mochila"},
-        {"oracion": "El motor del coche hace un ruido extraño.", "pregunta": "¿Cuál es el núcleo del sujeto?", "options": ["motor", "coche", "ruido"], "correcta": "motor"},
-        {"oracion": "Aquellos pájaros volaron hacia el sur.", "pregunta": "¿Cuál es el núcleo del predicado (verbo)?", "options": ["Aquellos", "volaron", "sur"], "correcta": "volaron"},
-        {"oracion": "La profesora de inglés explicó la lección.", "pregunta": "¿Cuál es el núcleo del sujeto?", "options": ["inglés", "lección", "profesoras"], "correcta": "profesora"},
-        {"oracion": "Tus amigos trajeron un regalo para ti.", "pregunta": "¿Cuál es el núcleo del predicado?", "options": ["trajeron", "amigos", "regalo"], "correcta": "trajeron"},
-        {"oracion": "Esa casa antigua tiene fantasmas.", "pregunta": "¿Cuál es el núcleo del sujeto?", "options": ["antigua", "fantasmas", "casa"], "correcta": "casa"},
-        {"oracion": "El cartero entregó las cartas a tiempo.", "pregunta": "¿Cuál es el núcleo del predicado?", "options": ["entregó", "cartero", "cartas"], "correcta": "entregó"},
-        {"oracion": "La lluvia intensa inundó las calles.", "pregunta": "¿Cuál es el núcleo del sujeto?", "options": ["intensa", "lluvia", "calles"], "correcta": "lluvia"},
-        {"oracion": "Ellos nadan en la piscina municipal.", "pregunta": "¿Cuál es el núcleo del predicado?", "options": ["nadan", "piscina", "Ellos"], "correcta": "nadan"},
-        {"oracion": "La capital de Francia es París.", "pregunta": "¿Cuál es el núcleo del sujeto?", "options": ["Francia", "París", "capital"], "correcta": "capital"},
-        {"oracion": "Aquel famoso actor firmó muchos autógrafos.", "pregunta": "¿Cuál es el núcleo del predicado?", "options": ["actor", "firmó", "autógrafos"], "correcta": "firmó"},
-        {"oracion": "Unos gatos blancos maúllan en el tejado.", "pregunta": "¿Cuál es el núcleo del sujeto?", "options": ["gatos", "blancos", "maúllan"], "correcta": "gatos"},
-        {"oracion": "El equipo de fútbol ganó el campeonato.", "pregunta": "¿Cuál es el núcleo del sujeto?", "options": ["fútbol", "campeonato", "equipo"], "correcta": "equipo"},
-        {"oracion": "Las manzanas rojas están deliciosas.", "pregunta": "¿Cuál es el núcleo del predicado?", "options": ["están", "rojas", "manzanas"], "correcta": "están"}
+        {"oracion": "El hábil mediocampista reparte el juego.", "pregunta": "¿Cuál es el núcleo del sujeto?", "options": ["hábil", "mediocampista", "reparte"], "correcta": "mediocampista"},
+        {"oracion": "La afición local canta himnos con fuerza.", "pregunta": "¿Cuál es el núcleo del sujeto?", "options": ["afición", "local", "canta"], "correcta": "afición"},
+        {"oracion": "El balón de cuero rebotó en el poste.", "pregunta": "¿Cuál es el núcleo del predicado (verbo)?", "options": ["balón", "cuero", "rebotó"], "correcta": "rebotó"},
+        {"oracion": "Ese portero suplente salvó al equipo.", "pregunta": "¿Cuál es el núcleo del sujeto?", "options": ["portero", "suplente", "equipo"], "correcta": "portero"},
+        {"oracion": "Los jugadores profesionales viajan en avión.", "pregunta": "¿Cuál es el núcleo del predicado?", "options": ["jugadores", "viajan", "avión"], "correcta": "viajan"},
+        {"oracion": "La tarjeta roja suspendió al defensa.", "pregunta": "¿Cuál es el núcleo del sujeto?", "options": ["roja", "tarjeta", "defensa"], "correcta": "tarjeta"},
+        {"oracion": "El capitán del equipo levantó la copa.", "pregunta": "¿Cuál es el núcleo del sujeto?", "options": ["capitán", "equipo", "copa"], "correcta": "capitán"},
+        {"oracion": "Cinco mil espectadores llenaron las gradas.", "pregunta": "¿Cuál es el núcleo del predicado?", "options": ["cinco mil", "llenaron", "gradas"], "correcta": "llenaron"},
+        {"oracion": "El joven canterano debutó con el primer equipo.", "pregunta": "¿Cuál es el núcleo del sujeto?", "options": ["joven", "debutó", "canterano"], "correcta": "canterano"},
+        {"oracion": "Las luces del estadio iluminan el campo.", "pregunta": "¿Cuál es el núcleo del sujeto?", "options": ["luces", "estadio", "iluminan"], "correcta": "luces"},
+        {"oracion": "El veloz lateral centró la pelota.", "pregunta": "¿Cuál es el núcleo del predicado?", "options": ["lateral", "centró", "pelota"], "correcta": "centró"},
+        {"oracion": "Esa jugada ensayada salió perfecta.", "pregunta": "¿Cuál es el núcleo del sujeto?", "options": ["jugada", "ensayada", "perfecta"], "correcta": "jugada"},
+        {"oracion": "Nuestros seguidores aplauden con entusiasmo.", "pregunta": "¿Cuál es el núcleo del predicado?", "options": ["seguidores", "entusiasmo", "aplauden"], "correcta": "aplauden"}
       ]
     },
     "3": {
-      "nombre": "Nivel 3: Complementos Directo e Indirecto",
+      "nombre": "Nivel 3: El Goleador (Complementos)",
       "preguntas": [
-        {"oracion": "Mario envió un mensaje a su madre.", "pregunta": "¿Cuál es el Complemento Directo (¿qué envió?)?", "options": ["un mensaje", "a su madre", "Mario"], "correcta": "un mensaje"},
-        {"oracion": "El jardinero riega las plantas cada tarde.", "pregunta": "¿Cuál es el Complemento Directo?", "options": ["cada tarde", "jardinero", "las plantas"], "correcta": "las plantas"},
-        {"oracion": "Dimos un aplauso a los músicos.", "pregunta": "¿Cuál es el Complemento Indirecto (¿a quién?)?", "options": ["un aplauso", "a los músicos", "Dimos"], "correcta": "a los músicos"},
-        {"oracion": "Ana compró bombones para sus sobrinos.", "pregunta": "¿Cuál es el Complemento Indirecto?", "options": ["bombones", "Ana", "para sus sobrinos"], "correcta": "para sus sobrinos"},
-        {"oracion": "El arquitecto diseñó el edificio.", "pregunta": "¿Cuál es el Complemento Directo?", "options": ["arquitecto", "el edificio", "diseñó"], "correcta": "el edificio"},
-        {"oracion": "Luis pidió la cuenta al camarero.", "pregunta": "¿Cuál es el Complemento Indirecto?", "options": ["al camarero", "la cuenta", "Luis"], "correcta": "al camarero"},
-        {"oracion": "Mi madre preparó una tarta de chocolate.", "pregunta": "¿Cuál es el Complemento Directo?", "options": ["una tarta de chocolate", "Mi madre", "preparó"], "correcta": "una tarta de chocolate"},
-        {"oracion": "Entregamos el paquete al portero.", "pregunta": "¿Cuál es el Complemento Directo?", "options": ["al portero", "Entregamos", "el paquete"], "correcta": "el paquete"},
-        {"oracion": "Escribí una carta a mi mejor amigo.", "pregunta": "¿Cuál es el Complemento Indirecto?", "options": ["una carta", "a mi mejor amigo", "Escribí"], "correcta": "a mi mejor amigo"},
-        {"oracion": "El policía puso una multa al conductor.", "pregunta": "¿Cuál es el Complemento Directo?", "options": ["al conductor", "una multa", "policía"], "correcta": "una multa"},
-        {"oracion": "Traje flores para mi abuela.", "pregunta": "¿Cuál es el Complemento Indirecto?", "options": ["para mi abuela", "flores", "Traje"], "correcta": "para mi abuela"},
-        {"oracion": "Los científicos descubrieron una nueva cura.", "pregunta": "¿Cuál es el Complemento Directo?", "options": ["científicos", "nueva cura", "una nueva cura"], "correcta": "una nueva cura"},
-        {"oracion": "Conté un secreto a mi hermano.", "pregunta": "¿Cuál es el Complemento Indirecto?", "options": ["a mi hermano", "un secreto", "Conté"], "correcta": "a mi hermano"}
+        {"oracion": "El juez de línea señaló el fuera de juego.", "pregunta": "¿Cuál es el Complemento Directo (¿qué señaló?)?", "options": ["el fuera de juego", "El juez de línea", "señaló"], "correcta": "el fuera de juego"},
+        {"oracion": "El delantero pidió el balón al mediocentro.", "pregunta": "¿Cuál es el Complemento Indirecto (¿a quién?)?", "options": ["el balón", "al mediocentro", "delantero"], "correcta": "al mediocentro"},
+        {"oracion": "Los patrocinadores regalaron camisetas a los niños.", "pregunta": "¿Cuál es el Complemento Directo?", "options": ["camisetas", "a los niños", "patrocinadores"], "correcta": "camisetas"},
+        {"oracion": "El defensa entregó la pelota al portero.", "pregunta": "¿Cuál es el Complemento Indirecto?", "options": ["defensa", "la pelota", "al portero"], "correcta": "al portero"},
+        {"oracion": "El club compró equipamiento nuevo.", "pregunta": "¿Cuál es el Complemento Directo?", "options": ["club", "equipamiento nuevo", "compro"], "correcta": "equipamiento nuevo"},
+        {"oracion": "El utillero preparó las botas para los jugadores.", "pregunta": "¿Cuál es el Complemento Indirecto?", "options": ["las botas", "preparó", "para los jugadores"], "correcta": "para los jugadores"},
+        {"oracion": "La FIFA organiza el mundial de fútbol.", "pregunta": "¿Cuál es el Complemento Directo?", "options": ["la FIFA", "el mundial de fútbol", "organiza"], "correcta": "el mundial de fútbol"},
+        {"oracion": "El masajista atendió al jugador lesionado.", "pregunta": "¿Cuál es el Complemento Directo?", "options": ["jugador lesionado", "masajista", "al jugador lesionado"], "correcta": "al jugador lesionado"},
+        {"oracion": "Entregamos las medallas a los campeones.", "pregunta": "¿Cuál es el Complemento Indirecto?", "options": ["las medallas", "a los campeones", "Entregamos"], "correcta": "a los campeones"},
+        {"oracion": "El presidente firmó el contrato del crack.", "pregunta": "¿Cuál es el Complemento Directo?", "options": ["el contrato del crack", "presidente", "firmó"], "correcta": "el contrato del crack"},
+        {"oracion": "El jardinero cortó el césped del estadio.", "pregunta": "¿Cuál es el Complemento Directo?", "options": ["el césped del estadio", "jardinero", "estadio"], "correcta": "el césped del estadio"},
+        {"oracion": "Enviamos una invitación al equipo rival.", "pregunta": "¿Cuál es el Complemento Indirecto?", "options": ["una invitación", "equipo rival", "al equipo rival"], "correcta": "al equipo rival"},
+        {"oracion": "El fotógrafo tomó muchas fotos de la final.", "pregunta": "¿Cuál es el Complemento Directo?", "options": ["fotógrafo", "muchas fotos de la final", "tomó"], "correcta": "muchas fotos de la final"}
       ]
     }
   }
