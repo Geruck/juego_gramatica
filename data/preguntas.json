@@ -1,0 +1,10 @@
+{
+  "es": {
+    "1": {
+      "nombre": "Nivel Inicial",
+      "preguntas": [
+        {"oracion": "El perro corre.", "pregunta": "¿Sujeto?", "options": ["El perro", "corre"], "correcta": "El perro"}
+      ]
+    }
+  }
+}
