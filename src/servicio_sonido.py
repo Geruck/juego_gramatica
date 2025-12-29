@@ -15,8 +15,8 @@ class ServicioSonido:
         # Diccionario con los nombres y archivos
         archivos = {
             "acierto": "acierto.wav",
-            "error": "error.wav",
-            "fin": "game_over.wav"
+            "error": "error.mp3",
+            "fin": "game_over.mp3"
         }
 
         for nombre, archivo in archivos.items():
